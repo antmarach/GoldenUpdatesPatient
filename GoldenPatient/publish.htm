@@ -1,0 +1,61 @@
+<!doctype html>
+<!-- [GPR] Install page for phones: https://antmarach.github.io/GoldenUpdatesPatient/GoldenPatient/publish.htm (the Release Desk "Install link").
+     Template: {{...}} were filled when the project was set up; tools/UploadGoldenFlutterUpdate.ps1 fills the [[...]]
+     values on every upload and writes it as GoldenPatient/publish.htm. Keep the [[...]] placeholders.
+     Related: tools/UploadGoldenFlutterUpdate.ps1, CLAUDE.md. Updated: 2026-11-16 - created (UpdateGoldenFlutterApp). -->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Golden Patient - تثبيت</title>
+<style>
+  :root{--brand:#4A3F6B;--gold:#C9A43C;--bg:#F5F3F8;--fg:#1f1b2b;--muted:#6b6580;--card:#fff;--line:#e4e0ec}
+  @media (prefers-color-scheme:dark){:root{--brand:#C9A43C;--bg:#16131f;--fg:#ece8f5;--muted:#a59fb8;--card:#221d30;--line:#352e48}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font-family:Tahoma,Arial,sans-serif;line-height:1.6}
+  header{background:#4A3F6B;color:#fff;padding:22px 16px 18px;text-align:center}
+  header h1{margin:0;font-size:24px}
+  header p{margin:4px 0 0;opacity:.85;font-size:14px}
+  main{max-width:520px;margin:0 auto;padding:16px;display:grid;gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+  .ver{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+  .ver b{color:var(--fg);font-size:18px}
+  a.btn{display:block;text-align:center;background:var(--gold);color:#1f1b2b;font-weight:bold;font-size:18px;
+        padding:14px;border-radius:12px;text-decoration:none;margin-top:12px}
+  a.alt{display:block;text-align:center;color:var(--brand);margin-top:10px;font-size:14px}
+  h2{font-size:16px;margin:0 0 8px;color:var(--brand)}
+  ol{margin:0;padding-right:20px}
+  li{margin-bottom:6px}
+  .small{font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Golden Patient</h1>
+  <p>نسخة تسجيل المرضى - غولدن كلينيك</p>
+</header>
+<main>
+  <div class="card">
+    <div class="ver"><span>الإصدار <b>1.0.8</b></span><span>2026-12-04</span></div>
+    <a class="btn" href="../GoldenPatient_11.apk" download>تنزيل التطبيق (32.2 MB)</a>
+    <a class="alt" href="../GoldenPatient_11.apk" download hidden>للهواتف القديمة: نسخة 32-bit (32.2 MB)</a>
+  </div>
+
+  <div class="card">
+    <h2>طريقة التثبيت</h2>
+    <ol>
+      <li>اضغط <b>تنزيل التطبيق</b> وانتظر انتهاء التنزيل.</li>
+      <li>افتح الملف الذي تم تنزيله واضغط <b>تثبيت</b>.</li>
+      <li>إن طلب الهاتف ذلك، اسمح للمتصفح بتثبيت التطبيقات ("السماح من هذا المصدر") ثم ارجع واضغط تثبيت.</li>
+      <li hidden>إن ظهرت رسالة أن التطبيق غير متوافق مع الهاتف، استخدم نسخة <b>32-bit</b>.</li>
+    </ol>
+    <p class="small">إن كان التطبيق مثبتاً على الهاتف فسيتم تحديثه وتبقى بياناته كما هي. بعد ذلك يتم التحديث من داخل التطبيق.</p>
+  </div>
+
+  <div class="card" >
+    <h2>ما الجديد</h2>
+    <div>• عندما يتغيّر عنوان IP لجهاز العيادة يجده التطبيق وحده باسمه، دون مسح الرمز من جديد.<br>• امسح رمز العيادة مرة أخيرة بعد هذا التحديث حتى يحفظ التطبيق اسم الجهاز.</div>
+  </div>
+</main>
+</body>
+</html>
